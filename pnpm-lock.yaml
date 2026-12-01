@@ -21,8 +21,8 @@ importers:
         specifier: ^2.0.4
         version: 2.0.4
       '@textlint-rule/textlint-rule-pattern':
-        specifier: ^2.0.2
-        version: 2.0.2
+        specifier: ^2.0.3
+        version: 2.0.3
       '@textlint/module-interop':
         specifier: ^15.6.1
         version: 15.8.0
@@ -862,8 +862,8 @@ packages:
   '@textlint-rule/textlint-rule-no-unmatched-pair@2.0.4':
     resolution: {integrity: sha512-g9Ge1xUV9xJy8T7nuutF/2J6Cg2mmPx4gKsC3dCdxVxuL0wMqOOnAi8l6psFpAQ5UFtQuAzwkdclrehPtBT5tg==}
 
-  '@textlint-rule/textlint-rule-pattern@2.0.2':
-    resolution: {integrity: sha512-qkEr3LZmEeJl9x70pX9ZVkqLNgdpHLVCtBUDM9kvRxTd1XEyWT9ZReZegJPWvbiWWanlfzZg75kR/A6SPZ8n5A==}
+  '@textlint-rule/textlint-rule-pattern@2.0.3':
+    resolution: {integrity: sha512-owJ7J4SaXtlH418jQa3v9uwlFJxysn2NbvFznxheh6YZPXPdVxMkQIY1mqT42vZwIX0pB1rLPQWjdlxiPSTX1Q==}
 
   '@textlint/ast-node-types@13.4.1':
     resolution: {integrity: sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ==}
@@ -4305,7 +4305,7 @@ snapshots:
       sentence-splitter: 5.0.1
       textlint-rule-helper: 2.5.0
 
-  '@textlint-rule/textlint-rule-pattern@2.0.2':
+  '@textlint-rule/textlint-rule-pattern@2.0.3':
     dependencies:
       '@textlint/regexp-string-matcher': 2.0.2
       textlint-rule-helper: 2.5.0
