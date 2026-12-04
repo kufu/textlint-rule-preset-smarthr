@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.39.0](https://github.com/kufu/textlint-rule-preset-smarthr/compare/v1.38.4...v1.39.0) (2026-12-04)
+
+
+### Features
+
+* チェックボックスの操作を「選択する」「押す」と書いた表記を検出するルールを追加 ([#861](https://github.com/kufu/textlint-rule-preset-smarthr/issues/861)) ([318a083](https://github.com/kufu/textlint-rule-preset-smarthr/commit/318a0832374ba843c1e8b09b9531edf4339f0665))
+
 ### [1.38.4](https://github.com/kufu/textlint-rule-preset-smarthr/compare/v1.38.3...v1.38.4) (2026-12-01)
 
 ### [1.38.3](https://github.com/kufu/textlint-rule-preset-smarthr/compare/v1.38.2...v1.38.3) (2026-11-04)
