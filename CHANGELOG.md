@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.40.0](https://github.com/kufu/textlint-rule-preset-smarthr/compare/v1.39.0...v1.40.0) (2026-12-09)
+
+
+### Features
+
+* 「スマートフォンアプリ」を「スマートフォン向けアプリ」に直すルールを追加 ([#864](https://github.com/kufu/textlint-rule-preset-smarthr/issues/864)) ([dde21fc](https://github.com/kufu/textlint-rule-preset-smarthr/commit/dde21fc5e87e31cc814aa403e1fe9058e740e467))
+
 ## [1.39.0](https://github.com/kufu/textlint-rule-preset-smarthr/compare/v1.38.4...v1.39.0) (2026-12-04)
 
 
