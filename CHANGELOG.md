@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.41.0](https://github.com/kufu/textlint-rule-preset-smarthr/compare/v1.40.0...v1.41.0) (2026-12-18)
+
+
+### Features
+
+* 「ヘルプ記事」を「ヘルプページ」に直すルールを追加 ([#868](https://github.com/kufu/textlint-rule-preset-smarthr/issues/868)) ([a0bf6a9](https://github.com/kufu/textlint-rule-preset-smarthr/commit/a0bf6a9c0474c0ada2e7c47178c1f79d21b77e3a))
+
 ## [1.40.0](https://github.com/kufu/textlint-rule-preset-smarthr/compare/v1.39.0...v1.40.0) (2026-12-09)
 
 
